@@ -28,6 +28,24 @@ try
     Console.WriteLine(createdId is null
         ? "Не вдалося додати статтю"
         : $"Статтю додано, новий id: {createdId}");
+
+    if (createdId is not null)
+    {
+        var patched = await client.PatchArticleAsync(createdId.Value, new
+        {
+            title = "Patched title",
+            description = "Partially updated via PATCH."
+        });
+
+        Console.WriteLine(patched is null
+            ? "PATCH не виконано (статтю не знайдено)"
+            : $"PATCH успішний: новий заголовок = {patched.Title}");
+
+        var deleted = await client.DeleteByIdAsync(createdId.Value);
+        Console.WriteLine(deleted
+            ? $"DELETE успішний: статтю id={createdId.Value} видалено"
+            : "DELETE не виконано (статтю не знайдено)");
+    }
 }
 catch (Exception ex)
 {
