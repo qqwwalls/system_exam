@@ -1,0 +1,51 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "milk",
+      "price": 60
+    },
+    {
+      "id": 2,
+      "title": "bread",
+      "price": 30
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Alex"
+    },
+    {
+      "id": 2,
+      "name": "Alice"
+    }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "title": "Intro to JSON Server",
+      "description": "Quick start guide for local REST API.",
+      "image": "https://picsum.photos/300/200",
+      "author": "Alex",
+      "date": "2026-04-03T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Async in C#",
+      "description": "How async/await works with HttpClient.",
+      "image": null,
+      "author": "Alice",
+      "date": "2026-04-02T08:30:00Z"
+    },
+    {
+      "Id": null,
+      "Title": "New article from C# client",
+      "Description": "Created via POST request.",
+      "Image": null,
+      "Author": "Helen",
+      "Date": "2026-04-03T16:48:36.6521602Z",
+      "id": 3
+    }
+  ]
+}
